@@ -29,6 +29,6 @@ java SentinelGUI
 
 ## Use
 
-1. Select teh "Add Folder" button to select the folder(s) that you would like to monitor.
+1. Select the "Add Folder" button to select the folder(s) that you would like to monitor.
 2. Select the "Start" button to begin monitoring for file changes inside of the folders specified in the previous step. File changes will be rocorded in the output table below the watchlist.
-3. Press "Stop" whenever you would like to stop watching for changes
+3. Press "Stop" whenever you would like to stop watching for changes.
