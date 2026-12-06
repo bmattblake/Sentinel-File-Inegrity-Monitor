@@ -5,9 +5,9 @@ Constantly watches specified folders for any changes and reports them to the use
 
 # How to Launch
 
-You will need a JDK installed on your local machine for this application to run. You can grab builds from [www.oracle.com/java/technologies/downloads](https://www.oracle.com/java/technologies/downloads/)
+You will need a JDK installed on your local machine for this application to run. You can grab builds from [www.oracle.com/java/technologies/downloads](https://www.oracle.com/java/technologies/downloads/).
 
-Before launching, you must set your current working directory to `sentinel`
+Before launching, you must set your current working directory to `sentinel`.
 
 ```Shell
 git clone https://github.com/bmattblake/Sentinel-File-Inegrity-Monitor.git
