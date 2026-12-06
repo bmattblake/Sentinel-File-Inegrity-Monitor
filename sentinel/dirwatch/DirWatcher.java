@@ -14,7 +14,7 @@ public class DirWatcher {
             // Create watcher
             WatchService watcher = FileSystems.getDefault().newWatchService();
 
-            // Create Hash Map to store paths and path keys
+            // Create hash map to store paths and path keys
             Map<WatchKey, Path> keyMap = new HashMap<>();
 
             // Add paths and their respective keys to keyMap for every path in pathArrayList
@@ -37,7 +37,7 @@ public class DirWatcher {
             for (WatchEvent<?> event : watchKey.pollEvents()) {
                 // Detirmine event type (Create, Modify, Delete)
                 WatchEvent.Kind<?> kind = event.kind();
-                // Get specific file associated wiht event
+                // Get specific file associated with event
                 Path fileName = (Path) event.context();
                 // Get Current time
                 Date currentTime = Calendar.getInstance().getTime();
