@@ -13,3 +13,5 @@ ConfigIO.class
 /config/paths
 /config/config
 .DS_Store
+sentinel/config/paths
+sentinel/config/config
