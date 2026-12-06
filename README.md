@@ -23,8 +23,8 @@ python3 launch.py
 Otherwise, you must compile and run the program manually.
 
 ```Shell
-javac SentinelGUI.java
-java SentinelGUI
+javac Main.java
+java Main
 ```
 
 ## Use
